@@ -27,6 +27,9 @@ class CountVowels
 //Kapag vowel ang character, dinadagdagan nito ang bilang ng mga vowel na nahanap.
 //Kapag natapos na ang pag-scan ng buong string, ipinapakita nito ang kabuuang bilang ng mga vowel.
 
+//Big-O Time Complexity: O(n)Ang n ay ang bilang ng characters sa string.
+//Kailangan i-check ng algorithm ang bawat character nang isang beses lang, kaya habang humahaba ang string, tumataas din nang linear ang oras ng pagtakbo.
+
 // Why i Think My Answer is Correct:
 //the algorithm checks each character of the string one by one and counts only the vowels. No built-in functions are used, and the string is scanned exactly once,
 //which makes the result and the Big-O analysis correct.
